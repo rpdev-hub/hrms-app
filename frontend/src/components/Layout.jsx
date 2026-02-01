@@ -7,10 +7,10 @@ const Layout = () => {
       {/* Sidebar */}
       <aside className="sidebar">
         <div className="flex items-center gap-3 px-2 mb-8">
-          <div className="w-8 h-8 rounded-lg bg-primary flex items-center justify-center text-white font-bold text-xl" style={{backgroundColor: 'var(--primary)'}}>
+          <div className="w-8 h-8 rounded-lg bg-primary flex items-center justify-center text-white font-bold text-xl" style={{ backgroundColor: 'var(--primary)' }}>
             H
           </div>
-          <span className="text-xl font-bold tracking-tight">HRMS <span style={{color: 'var(--primary)'}}>Pro</span></span>
+          <span className="text-xl font-bold tracking-tight">RMS <span style={{ color: 'var(--primary)' }}>Pro</span></span>
         </div>
 
         <nav className="flex-1">
@@ -44,24 +44,24 @@ const Layout = () => {
             <h2 className="text-2xl font-bold">Welcome back, Admin</h2>
             <p className="text-muted text-sm">Here's what's happening with your team today.</p>
           </div>
-          
+
           <div className="flex items-center gap-4">
-             <button className="btn btn-secondary btn-icon">
-                <Settings size={20} />
-             </button>
-             <div className="flex items-center gap-3 pl-4 border-l">
-                <div className="text-right hidden md:block">
-                    <div className="font-semibold text-sm">Renji P.</div>
-                    <div className="text-xs text-muted">HR Manager</div>
-                </div>
-                <div className="avatar">RP</div>
-             </div>
+            <button className="btn btn-secondary btn-icon">
+              <Settings size={20} />
+            </button>
+            <div className="flex items-center gap-3 pl-4 border-l">
+              <div className="text-right hidden md:block">
+                <div className="font-semibold text-sm">Renji P.</div>
+                <div className="text-xs text-muted">HR Manager</div>
+              </div>
+              <div className="avatar">RP</div>
+            </div>
           </div>
         </header>
 
         {/* Page Content */}
         <div className="fade-in">
-            <Outlet />
+          <Outlet />
         </div>
       </main>
     </div>
